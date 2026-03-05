@@ -1,0 +1,8 @@
+C:\Users\tanulo\source\repos\GyakFajlkezel_Makula Elemér Rikárdó\fajlkezeles\bin\Debug\fajlkezeles.exe.config
+C:\Users\tanulo\source\repos\GyakFajlkezel_Makula Elemér Rikárdó\fajlkezeles\bin\Debug\fajlkezeles.exe
+C:\Users\tanulo\source\repos\GyakFajlkezel_Makula Elemér Rikárdó\fajlkezeles\bin\Debug\fajlkezeles.pdb
+C:\Users\tanulo\source\repos\GyakFajlkezel_Makula Elemér Rikárdó\fajlkezeles\obj\Debug\fajlkezeles.csproj.AssemblyReference.cache
+C:\Users\tanulo\source\repos\GyakFajlkezel_Makula Elemér Rikárdó\fajlkezeles\obj\Debug\fajlkezeles.csproj.SuggestedBindingRedirects.cache
+C:\Users\tanulo\source\repos\GyakFajlkezel_Makula Elemér Rikárdó\fajlkezeles\obj\Debug\fajlkezeles.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\GyakFajlkezel_Makula Elemér Rikárdó\fajlkezeles\obj\Debug\fajlkezeles.exe
+C:\Users\tanulo\source\repos\GyakFajlkezel_Makula Elemér Rikárdó\fajlkezeles\obj\Debug\fajlkezeles.pdb

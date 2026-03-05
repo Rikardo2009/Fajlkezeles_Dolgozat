@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fajlkezeles", "fajlkezeles\fajlkezeles.csproj", "{AE96C304-C6E9-4F81-BF8C-C5139D2186BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2.feladat", "2.feladat\2.feladat.csproj", "{FD9387FF-C655-406C-BF15-F2C373114BAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3.feladat", "3.feladat\3.feladat.csproj", "{DB0BECEF-1CE1-4DBF-9E0C-7EA61EBC36E5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AE96C304-C6E9-4F81-BF8C-C5139D2186BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE96C304-C6E9-4F81-BF8C-C5139D2186BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE96C304-C6E9-4F81-BF8C-C5139D2186BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE96C304-C6E9-4F81-BF8C-C5139D2186BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FD9387FF-C655-406C-BF15-F2C373114BAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD9387FF-C655-406C-BF15-F2C373114BAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD9387FF-C655-406C-BF15-F2C373114BAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD9387FF-C655-406C-BF15-F2C373114BAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DB0BECEF-1CE1-4DBF-9E0C-7EA61EBC36E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB0BECEF-1CE1-4DBF-9E0C-7EA61EBC36E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB0BECEF-1CE1-4DBF-9E0C-7EA61EBC36E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB0BECEF-1CE1-4DBF-9E0C-7EA61EBC36E5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77F4678D-B0BE-4BEA-B182-069F5B8A2D88}
+	EndGlobalSection
+EndGlobal
